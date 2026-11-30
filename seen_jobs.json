@@ -4548,5 +4548,26 @@
     "company": "Capital One UK",
     "matched": false,
     "date": "2026-11-30T04:56:04.567Z"
+  },
+  {
+    "id": "5983280609",
+    "title": "Construction Graduate Programme",
+    "company": "Lidl",
+    "matched": false,
+    "date": "2026-11-30T20:36:45.347Z"
+  },
+  {
+    "id": "5976464711",
+    "title": "Finance Analyst",
+    "company": "Harper May",
+    "matched": true,
+    "date": "2026-11-30T20:36:52.516Z"
+  },
+  {
+    "id": "5856857400",
+    "title": "Collections Analyst",
+    "company": "Carmoola",
+    "matched": true,
+    "date": "2026-11-30T20:36:59.848Z"
   }
 ]
