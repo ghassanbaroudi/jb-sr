@@ -4569,5 +4569,40 @@
     "company": "Carmoola",
     "matched": true,
     "date": "2026-11-30T20:36:59.848Z"
+  },
+  {
+    "id": "5983698744",
+    "title": "Portfolio Analyst",
+    "company": "Leverton Search",
+    "matched": true,
+    "date": "2026-12-01T12:49:36.478Z"
+  },
+  {
+    "id": "5983869481",
+    "title": "eBilling Rates Analyst",
+    "company": "Larbey Evans Ltd",
+    "matched": true,
+    "date": "2026-12-01T12:49:43.378Z"
+  },
+  {
+    "id": "5983868993",
+    "title": "Records Management Analyst",
+    "company": "Larbey Evans Ltd",
+    "matched": false,
+    "date": "2026-12-01T12:49:49.812Z"
+  },
+  {
+    "id": "5983698740",
+    "title": "Charles River Analyst",
+    "company": "McCabe & Barton",
+    "matched": false,
+    "date": "2026-12-01T12:49:56.499Z"
+  },
+  {
+    "id": "5978586188",
+    "title": "Senior FP&A Analyst",
+    "company": "Morgan McKinley",
+    "matched": false,
+    "date": "2026-12-01T12:50:03.061Z"
   }
 ]
