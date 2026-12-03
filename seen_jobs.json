@@ -4632,5 +4632,103 @@
     "company": "DGH Recruitment",
     "matched": false,
     "date": "2026-12-02T13:21:20.604Z"
+  },
+  {
+    "id": "5988176219",
+    "title": "Analyst, Graduate Programme",
+    "company": "Carnall Farrar",
+    "matched": false,
+    "date": "2026-12-03T17:36:57.922Z"
+  },
+  {
+    "id": "5987412841",
+    "title": "Senior Curves Analyst",
+    "company": "Centrica - CHP",
+    "matched": false,
+    "date": "2026-12-03T17:37:04.342Z"
+  },
+  {
+    "id": "5966896341",
+    "title": "HR Systems Analyst (SuccessFactors)",
+    "company": "DGH Recruitment",
+    "matched": false,
+    "date": "2026-12-03T17:37:10.741Z"
+  },
+  {
+    "id": "5934372900",
+    "title": "Lead Product Analyst - FinCrime",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-03T17:37:17.363Z"
+  },
+  {
+    "id": "5983699019",
+    "title": "Senior Threat Intelligence Analyst",
+    "company": "Ntt Data",
+    "matched": false,
+    "date": "2026-12-03T17:37:23.846Z"
+  },
+  {
+    "id": "5960246802",
+    "title": "Senior Trust Security Analyst",
+    "company": "NICE",
+    "matched": false,
+    "date": "2026-12-03T17:37:30.269Z"
+  },
+  {
+    "id": "5930867280",
+    "title": "Senior Data Analyst - Growth",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-03T17:37:36.779Z"
+  },
+  {
+    "id": "5984833841",
+    "title": "Senior Deal Desk Analyst",
+    "company": "Vercel",
+    "matched": false,
+    "date": "2026-12-03T17:37:43.185Z"
+  },
+  {
+    "id": "5966879623",
+    "title": "Quantitative Research Analyst - PIMCO",
+    "company": "PIMCO",
+    "matched": false,
+    "date": "2026-12-03T17:37:49.693Z"
+  },
+  {
+    "id": "5934376189",
+    "title": "Lead Data Analyst - Treasury Operations",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-03T17:37:56.166Z"
+  },
+  {
+    "id": "5932217937",
+    "title": "Senior Product Analyst - Financial Crime",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-03T17:38:02.628Z"
+  },
+  {
+    "id": "5930867286",
+    "title": "Lead Analyst - Payment Operations Risk",
+    "company": "Wise",
+    "matched": true,
+    "date": "2026-12-03T17:38:09.827Z"
+  },
+  {
+    "id": "5932217876",
+    "title": "Senior Product Analyst (IC2), SEND",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-03T17:38:16.342Z"
+  },
+  {
+    "id": "5983699056",
+    "title": "Senior Corporate Security Operations Analyst",
+    "company": "Mastercard",
+    "matched": false,
+    "date": "2026-12-03T17:38:22.774Z"
   }
 ]
