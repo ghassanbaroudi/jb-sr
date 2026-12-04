@@ -4730,5 +4730,40 @@
     "company": "Mastercard",
     "matched": false,
     "date": "2026-12-03T17:38:22.774Z"
+  },
+  {
+    "id": "5989228181",
+    "title": "ICAEW/ ACCA Trainee Accountant - 2027 Graduate Programme - London",
+    "company": "Wellers",
+    "matched": true,
+    "date": "2026-12-04T10:01:45.489Z"
+  },
+  {
+    "id": "5984302837",
+    "title": "Commercial Analyst - Clapham Junction",
+    "company": "The Gym Group",
+    "matched": true,
+    "date": "2026-12-04T10:01:52.443Z"
+  },
+  {
+    "id": "5989077764",
+    "title": "Senior Actuarial Analyst, Financial Lines",
+    "company": "Travelers",
+    "matched": false,
+    "date": "2026-12-04T10:01:59.172Z"
+  },
+  {
+    "id": "5984531348",
+    "title": "Third Party And Regulatory Engagement Analyst",
+    "company": "Teksystems",
+    "matched": true,
+    "date": "2026-12-04T10:02:06.100Z"
+  },
+  {
+    "id": "5989276082",
+    "title": "Finance Systems/FPA Analyst - entertainment",
+    "company": "Handle Recruitment Limited",
+    "matched": true,
+    "date": "2026-12-04T10:02:13.504Z"
   }
 ]
