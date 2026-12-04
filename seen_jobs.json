@@ -4765,5 +4765,26 @@
     "company": "Handle Recruitment Limited",
     "matched": true,
     "date": "2026-12-04T10:02:13.504Z"
+  },
+  {
+    "id": "5989900017",
+    "title": "Business Analyst",
+    "company": "Xcede",
+    "matched": false,
+    "date": "2026-12-04T20:01:19.924Z"
+  },
+  {
+    "id": "5977893648",
+    "title": "International Regulatory Business Analyst - Associate",
+    "company": "Hackajob Ltd",
+    "matched": true,
+    "date": "2026-12-04T20:01:26.761Z"
+  },
+  {
+    "id": "5989751436",
+    "title": "FX Options Quantitative Analyst",
+    "company": "Harvey Nash",
+    "matched": false,
+    "date": "2026-12-04T20:01:33.286Z"
   }
 ]
