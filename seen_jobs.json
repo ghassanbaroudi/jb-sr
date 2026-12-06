@@ -4800,5 +4800,47 @@
     "company": "HAYS",
     "matched": false,
     "date": "2026-12-06T01:19:38.560Z"
+  },
+  {
+    "id": "5991898417",
+    "title": "Senior SOC Analyst",
+    "company": "Stott & May Professional Search Limited ",
+    "matched": false,
+    "date": "2026-12-06T12:43:13.298Z"
+  },
+  {
+    "id": "5992177454",
+    "title": "Senior Impact Analyst",
+    "company": "TPXImpact Holdings Plc",
+    "matched": false,
+    "date": "2026-12-06T12:43:19.951Z"
+  },
+  {
+    "id": "5983699010",
+    "title": "Senior Analyst, Strategy, Global Markets",
+    "company": "Mastercard",
+    "matched": true,
+    "date": "2026-12-06T12:43:27.009Z"
+  },
+  {
+    "id": "5961548445",
+    "title": "Senior Analyst, Risk Management FTC",
+    "company": "Intercontinental Exchange Holdings",
+    "matched": false,
+    "date": "2026-12-06T12:43:33.394Z"
+  },
+  {
+    "id": "5961547840",
+    "title": "Senior Analyst, Counterparty AML Management",
+    "company": "Intercontinental Exchange Holdings",
+    "matched": false,
+    "date": "2026-12-06T12:43:40.023Z"
+  },
+  {
+    "id": "5948546955",
+    "title": "Analyst/Associate, Real Estate Debt",
+    "company": "Government of Singapore Investment Corporation",
+    "matched": true,
+    "date": "2026-12-06T12:43:47.409Z"
   }
 ]
