@@ -4940,5 +4940,75 @@
     "company": "Woodhouse Property Recruitment Limited",
     "matched": false,
     "date": "2026-12-08T08:55:18.694Z"
+  },
+  {
+    "id": "5977403183",
+    "title": "Graduate/Trainee Recruitment Consultant",
+    "company": "SW6 Associates Limited",
+    "matched": false,
+    "date": "2026-12-08T22:44:01.478Z"
+  },
+  {
+    "id": "5981645800",
+    "title": "2027 Graduate Programme - Property & Buildings Building Services",
+    "company": "WSP",
+    "matched": true,
+    "date": "2026-12-08T22:44:08.901Z"
+  },
+  {
+    "id": "5913579510",
+    "title": "2027 Graduate Programme - Building Specialists - Fire Engineering",
+    "company": "WSP",
+    "matched": false,
+    "date": "2026-12-08T22:44:15.448Z"
+  },
+  {
+    "id": "5989418660",
+    "title": "2027 Graduate Programme - Quantitative Credit Risk Trader",
+    "company": "Rothesay Graduates",
+    "matched": true,
+    "date": "2026-12-08T22:44:22.769Z"
+  },
+  {
+    "id": "5976526061",
+    "title": "Graduate Regional Sales Consultant",
+    "company": "Celsius Graduate Recruitment",
+    "matched": false,
+    "date": "2026-12-08T22:44:29.230Z"
+  },
+  {
+    "id": "5978177150",
+    "title": "2027 Finance (within Wealth Management) Graduate Programme",
+    "company": "Schroders",
+    "matched": true,
+    "date": "2026-12-08T22:44:36.128Z"
+  },
+  {
+    "id": "5889017308",
+    "title": "Engineering Graduate Programme (Business Analysis / Project Management)",
+    "company": "London Stock Exchange Group",
+    "matched": true,
+    "date": "2026-12-08T22:44:43.407Z"
+  },
+  {
+    "id": "5994395952",
+    "title": "Tradefloor Support Analyst",
+    "company": "Lorien Resourcing Limited",
+    "matched": false,
+    "date": "2026-12-08T22:44:50.124Z"
+  },
+  {
+    "id": "5993905804",
+    "title": "Senior Data Analyst, Language and Text",
+    "company": "Breast Cancer Now",
+    "matched": false,
+    "date": "2026-12-08T22:44:56.697Z"
+  },
+  {
+    "id": "5946982725",
+    "title": "Quantitative Research Analyst, Mortgages - PIMCO",
+    "company": "PIMCO",
+    "matched": true,
+    "date": "2026-12-08T22:45:03.820Z"
   }
 ]
