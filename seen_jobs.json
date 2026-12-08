@@ -4905,5 +4905,40 @@
     "company": "SitusAMC",
     "matched": true,
     "date": "2026-12-07T21:08:24.616Z"
+  },
+  {
+    "id": "5976478993",
+    "title": "Hotel Management Graduate Programme 2027",
+    "company": "Leonardo Royal Hotel St Paul's",
+    "matched": false,
+    "date": "2026-12-08T08:54:51.214Z"
+  },
+  {
+    "id": "5988427608",
+    "title": "Underwriting Analyst",
+    "company": "IPS Group",
+    "matched": true,
+    "date": "2026-12-08T08:54:58.244Z"
+  },
+  {
+    "id": "5994246485",
+    "title": "Procurement Analyst",
+    "company": "M&G CWS",
+    "matched": true,
+    "date": "2026-12-08T08:55:05.402Z"
+  },
+  {
+    "id": "5993904932",
+    "title": "Institutional Sales Project Analyst",
+    "company": "Fisher Investments",
+    "matched": true,
+    "date": "2026-12-08T08:55:12.434Z"
+  },
+  {
+    "id": "5986421226",
+    "title": "Rights of Light CAD Analyst",
+    "company": "Woodhouse Property Recruitment Limited",
+    "matched": false,
+    "date": "2026-12-08T08:55:18.694Z"
   }
 ]
