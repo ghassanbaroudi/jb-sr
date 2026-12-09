@@ -5010,5 +5010,26 @@
     "company": "PIMCO",
     "matched": true,
     "date": "2026-12-08T22:45:03.820Z"
+  },
+  {
+    "id": "5995294898",
+    "title": "Institutional Sales Project Analyst",
+    "company": "Fisher Investments",
+    "matched": true,
+    "date": "2026-12-09T08:22:41.268Z"
+  },
+  {
+    "id": "5993904934",
+    "title": "Private Client Advice Business Assurance Analyst",
+    "company": "Fisher Investments",
+    "matched": true,
+    "date": "2026-12-09T08:22:48.083Z"
+  },
+  {
+    "id": "5995382236",
+    "title": "Support Analyst - LNG Planlogic EOS",
+    "company": "Computer Futures",
+    "matched": false,
+    "date": "2026-12-09T08:22:54.473Z"
   }
 ]
