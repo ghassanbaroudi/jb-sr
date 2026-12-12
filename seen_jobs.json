@@ -5129,5 +5129,40 @@
     "company": "Spencer Clarke Group",
     "matched": false,
     "date": "2026-12-11T09:55:11.195Z"
+  },
+  {
+    "id": "6000423944",
+    "title": "Analyst",
+    "company": "Unknown Employer",
+    "matched": true,
+    "date": "2026-12-12T04:42:52.383Z"
+  },
+  {
+    "id": "5964591025",
+    "title": "Senior Rights of Light CAD Analyst - Part-Time",
+    "company": "Sento Talent",
+    "matched": false,
+    "date": "2026-12-12T04:42:58.772Z"
+  },
+  {
+    "id": "5995011080",
+    "title": "Trainee Data Analyst Programme, No Experience Needed | Self Funded",
+    "company": "Londons Professional Accountants",
+    "matched": false,
+    "date": "2026-12-12T04:43:05.131Z"
+  },
+  {
+    "id": "5990684990",
+    "title": "Retail & Warehousing Support Analyst (D365 Commerce and WMS)",
+    "company": "Le Creuset UK Ltd",
+    "matched": false,
+    "date": "2026-12-12T04:43:11.690Z"
+  },
+  {
+    "id": "6000103279",
+    "title": "Finance Analyst",
+    "company": "Harper May",
+    "matched": true,
+    "date": "2026-12-12T04:43:18.385Z"
   }
 ]
