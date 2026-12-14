@@ -5206,5 +5206,33 @@
     "company": "Sanderson Government and Defence",
     "matched": false,
     "date": "2026-12-14T02:50:36.585Z"
+  },
+  {
+    "id": "6003164855",
+    "title": "Institutional Sales Project Analyst",
+    "company": "Fisher Investments",
+    "matched": true,
+    "date": "2026-12-14T20:10:21.206Z"
+  },
+  {
+    "id": "6003164860",
+    "title": "Private Client Advice Business Assurance Analyst",
+    "company": "Fisher Investments",
+    "matched": true,
+    "date": "2026-12-14T20:10:27.970Z"
+  },
+  {
+    "id": "6003833690",
+    "title": "Finance Analyst",
+    "company": "Harper May",
+    "matched": true,
+    "date": "2026-12-14T20:10:34.762Z"
+  },
+  {
+    "id": "5985324671",
+    "title": "Finance Analyst",
+    "company": "Harper May",
+    "matched": true,
+    "date": "2026-12-14T20:10:41.524Z"
   }
 ]
