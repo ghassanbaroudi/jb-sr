@@ -5262,5 +5262,47 @@
     "company": "Goodman Masson",
     "matched": false,
     "date": "2026-12-15T17:27:30.648Z"
+  },
+  {
+    "id": "6005397160",
+    "title": "Food & Beverage Graduate Programme",
+    "company": "The Dorchester",
+    "matched": false,
+    "date": "2026-12-16T20:31:57.480Z"
+  },
+  {
+    "id": "5965619669",
+    "title": "Construction Cost Analyst",
+    "company": "Hackajob Ltd",
+    "matched": true,
+    "date": "2026-12-16T20:32:04.599Z"
+  },
+  {
+    "id": "6003164853",
+    "title": "Business Assurance Analyst - Private Client Advice",
+    "company": "Fisher Investments",
+    "matched": true,
+    "date": "2026-12-16T20:32:11.703Z"
+  },
+  {
+    "id": "6006132496",
+    "title": "Analyst",
+    "company": "Revenue Management Solutions",
+    "matched": true,
+    "date": "2026-12-16T20:32:18.814Z"
+  },
+  {
+    "id": "6005343238",
+    "title": "Senior Knowledge Systems Analyst",
+    "company": "DGH Recruitment",
+    "matched": false,
+    "date": "2026-12-16T20:32:25.189Z"
+  },
+  {
+    "id": "6006921712",
+    "title": "Product Analyst / Business Analyst",
+    "company": "Sanderson",
+    "matched": true,
+    "date": "2026-12-16T20:32:32.470Z"
   }
 ]
