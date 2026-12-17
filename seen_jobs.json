@@ -5304,5 +5304,33 @@
     "company": "Sanderson",
     "matched": true,
     "date": "2026-12-16T20:32:32.470Z"
+  },
+  {
+    "id": "5983694966",
+    "title": "Quantitative Analyst",
+    "company": "Spectrum IT",
+    "matched": false,
+    "date": "2026-12-17T03:47:45.269Z"
+  },
+  {
+    "id": "6000103292",
+    "title": "Finance Analyst",
+    "company": "Harper May",
+    "matched": true,
+    "date": "2026-12-17T03:47:52.288Z"
+  },
+  {
+    "id": "5972799900",
+    "title": "FP&A Analyst",
+    "company": "ITRS",
+    "matched": true,
+    "date": "2026-12-17T03:47:59.201Z"
+  },
+  {
+    "id": "5986458244",
+    "title": "Transformation Analyst",
+    "company": "Rentokil Initial Group",
+    "matched": true,
+    "date": "2026-12-17T03:48:06.151Z"
   }
 ]
