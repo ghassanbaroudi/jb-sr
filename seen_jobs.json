@@ -5381,5 +5381,19 @@
     "company": "Lorien Resourcing Limited",
     "matched": false,
     "date": "2026-12-18T10:09:36.817Z"
+  },
+  {
+    "id": "6009570220",
+    "title": "Financial Data Analyst",
+    "company": "LANCESOFT LTD",
+    "matched": true,
+    "date": "2026-12-18T17:01:50.193Z"
+  },
+  {
+    "id": "6007629126",
+    "title": "Cost & Commercial Analyst",
+    "company": "Jones Lang LaSalle Limited",
+    "matched": true,
+    "date": "2026-12-18T17:01:57.054Z"
   }
 ]
