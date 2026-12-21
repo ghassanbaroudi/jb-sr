@@ -5444,5 +5444,124 @@
     "company": "Capital One UK",
     "matched": true,
     "date": "2026-12-21T02:58:18.094Z"
+  },
+  {
+    "id": "5996115139",
+    "title": "Risk Analyst",
+    "company": "Intercontinental Exchange",
+    "matched": true,
+    "date": "2026-12-21T11:19:37.269Z"
+  },
+  {
+    "id": "6005190020",
+    "title": "Quantitative Analyst",
+    "company": "Anson McCade",
+    "matched": false,
+    "date": "2026-12-21T11:19:43.996Z"
+  },
+  {
+    "id": "6005190052",
+    "title": "Investment Analyst",
+    "company": "Optimus E2E",
+    "matched": true,
+    "date": "2026-12-21T11:19:50.717Z"
+  },
+  {
+    "id": "6005190004",
+    "title": "Commodities Analyst",
+    "company": "Anson McCade",
+    "matched": false,
+    "date": "2026-12-21T11:19:57.153Z"
+  },
+  {
+    "id": "6007106275",
+    "title": "AI Analyst - Bruin",
+    "company": "Bruin",
+    "matched": false,
+    "date": "2026-12-21T11:20:03.742Z"
+  },
+  {
+    "id": "5987671047",
+    "title": "Principal Logistics Analyst",
+    "company": "S&P Global",
+    "matched": false,
+    "date": "2026-12-21T11:20:10.187Z"
+  },
+  {
+    "id": "5994694109",
+    "title": "Cyber Business Analyst",
+    "company": "Emagine Consulting",
+    "matched": true,
+    "date": "2026-12-21T11:20:17.105Z"
+  },
+  {
+    "id": "5936685692",
+    "title": "Investment Operations Analyst",
+    "company": "Jupiter Asset Management Ltd",
+    "matched": true,
+    "date": "2026-12-21T11:20:23.777Z"
+  },
+  {
+    "id": "6010033679",
+    "title": "ESG Analyst - eFinancialCareers",
+    "company": "eFinancialCareers",
+    "matched": true,
+    "date": "2026-12-21T11:20:30.661Z"
+  },
+  {
+    "id": "5945815881",
+    "title": "Senior Quantitative Analyst",
+    "company": "Intercontinental Exchange",
+    "matched": false,
+    "date": "2026-12-21T11:20:37.093Z"
+  },
+  {
+    "id": "5968091702",
+    "title": "Operations Analyst - Macro / Credit",
+    "company": "One Ten Associates",
+    "matched": false,
+    "date": "2026-12-21T11:20:43.520Z"
+  },
+  {
+    "id": "5988200926",
+    "title": "Trading Systems Analyst - Bruin",
+    "company": "Bruin",
+    "matched": true,
+    "date": "2026-12-21T11:20:50.534Z"
+  },
+  {
+    "id": "5993590436",
+    "title": "Quant Analyst/Quant Developer",
+    "company": "Selby Jennings",
+    "matched": false,
+    "date": "2026-12-21T11:20:56.793Z"
+  },
+  {
+    "id": "5989998881",
+    "title": "Reward Analyst - Goodman Masson",
+    "company": "Goodman Masson",
+    "matched": false,
+    "date": "2026-12-21T11:21:03.300Z"
+  },
+  {
+    "id": "5993506193",
+    "title": "Junior Finance Analyst - eFinancialCareers",
+    "company": "eFinancialCareers",
+    "matched": true,
+    "date": "2026-12-21T11:21:10.358Z"
+  },
+  {
+    "id": "5840293735",
+    "title": "Financial Analyst - Educate2trade Ltd",
+    "company": "Educate2trade Ltd",
+    "matched": true,
+    "date": "2026-12-21T11:21:17.307Z"
+  },
+  {
+    "id": "5987670969",
+    "title": "Senior Analyst - Insurance Ratings",
+    "company": "S&P Global",
+    "matched": false,
+    "date": "2026-12-21T11:21:23.734Z"
   }
 ]
