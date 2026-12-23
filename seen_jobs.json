@@ -5682,5 +5682,89 @@
     "company": "S&P Global",
     "matched": true,
     "date": "2026-12-22T21:09:03.338Z"
+  },
+  {
+    "id": "6018510615",
+    "title": "Trainee/Graduate Recruitment Consultant",
+    "company": "SW6 Associates Limited",
+    "matched": false,
+    "date": "2026-12-23T18:22:00.941Z"
+  },
+  {
+    "id": "6018519012",
+    "title": "Quantitative Analytics Associate Graduate Programme",
+    "company": "Hackajob Ltd",
+    "matched": true,
+    "date": "2026-12-23T18:22:07.974Z"
+  },
+  {
+    "id": "6018516223",
+    "title": "Trainee/Graduate Recruiter - Seeking Sportspeople",
+    "company": "SW6 Associates Limited",
+    "matched": false,
+    "date": "2026-12-23T18:22:14.272Z"
+  },
+  {
+    "id": "5996227922",
+    "title": "Business Analyst",
+    "company": "FDM Group",
+    "matched": true,
+    "date": "2026-12-23T18:22:21.438Z"
+  },
+  {
+    "id": "5999887795",
+    "title": "Quantitative Analyst",
+    "company": "G-Research",
+    "matched": false,
+    "date": "2026-12-23T18:22:28.139Z"
+  },
+  {
+    "id": "6016064081",
+    "title": "Lead Product Analyst",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-23T18:22:34.628Z"
+  },
+  {
+    "id": "6016064087",
+    "title": "Lead Product Analyst - FinCrime",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-23T18:22:41.132Z"
+  },
+  {
+    "id": "6016064083",
+    "title": "Senior Data Analyst - Growth",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-23T18:22:48.729Z"
+  },
+  {
+    "id": "6016063991",
+    "title": "Senior Analyst - Organic Acquisition",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-23T18:22:55.245Z"
+  },
+  {
+    "id": "6018625479",
+    "title": "Senior Business Analyst",
+    "company": "twentyAI",
+    "matched": false,
+    "date": "2026-12-23T18:23:01.751Z"
+  },
+  {
+    "id": "6016064086",
+    "title": "Lead Data Analyst, Customer Support",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-23T18:23:08.562Z"
+  },
+  {
+    "id": "6016064163",
+    "title": "Lead Data Analyst - FinCrime Operations",
+    "company": "Wise",
+    "matched": false,
+    "date": "2026-12-23T18:23:15.152Z"
   }
 ]
