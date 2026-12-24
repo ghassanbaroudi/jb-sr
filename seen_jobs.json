@@ -5780,5 +5780,40 @@
     "company": "Anson McCade",
     "matched": false,
     "date": "2026-12-24T11:10:00.500Z"
+  },
+  {
+    "id": "6018508402",
+    "title": "Audit Graduate Programme",
+    "company": "Hackajob Ltd",
+    "matched": false,
+    "date": "2026-12-24T23:49:58.965Z"
+  },
+  {
+    "id": "6017263029",
+    "title": "Research Analyst - Michael Page",
+    "company": "Michael Page",
+    "matched": true,
+    "date": "2026-12-24T23:50:05.795Z"
+  },
+  {
+    "id": "6018625521",
+    "title": "Business Analyst at Challenger Exchange",
+    "company": "Harrington Starr",
+    "matched": true,
+    "date": "2026-12-24T23:50:12.905Z"
+  },
+  {
+    "id": "6018625279",
+    "title": "Financial Analyst - Educate2trade Ltd",
+    "company": "Educate2trade Ltd",
+    "matched": true,
+    "date": "2026-12-24T23:50:19.876Z"
+  },
+  {
+    "id": "5992462695",
+    "title": "Quantitative Research Analyst - PIMCO",
+    "company": "PIMCO",
+    "matched": false,
+    "date": "2026-12-24T23:50:26.320Z"
   }
 ]
