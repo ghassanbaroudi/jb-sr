@@ -5850,5 +5850,19 @@
     "company": "PIMCO",
     "matched": false,
     "date": "2026-12-27T10:48:16.544Z"
+  },
+  {
+    "id": "6023069863",
+    "title": "Senior Strategy Analyst",
+    "company": "Capital One UK",
+    "matched": true,
+    "date": "2026-12-28T03:46:11.560Z"
+  },
+  {
+    "id": "6023069748",
+    "title": "Senior Business Analyst",
+    "company": "Capital One UK",
+    "matched": false,
+    "date": "2026-12-28T03:46:17.974Z"
   }
 ]
