@@ -5878,5 +5878,12 @@
     "company": "S&P Global",
     "matched": true,
     "date": "2026-12-29T19:20:05.761Z"
+  },
+  {
+    "id": "6025567147",
+    "title": "Senior Delegated Authority Analyst",
+    "company": "Comtecs Ltd",
+    "matched": false,
+    "date": "2026-12-30T18:49:58.067Z"
   }
 ]
