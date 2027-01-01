@@ -5913,5 +5913,54 @@
     "company": "Profectus Recruitment",
     "matched": false,
     "date": "2027-01-01T11:57:35.019Z"
+  },
+  {
+    "id": "6028021461",
+    "title": "IT Service Desk Analyst",
+    "company": "IT Service Desk Analyst",
+    "matched": false,
+    "date": "2027-01-01T19:20:48.534Z"
+  },
+  {
+    "id": "6028032565",
+    "title": "Data Analyst",
+    "company": "Pulse Group",
+    "matched": false,
+    "date": "2027-01-01T19:20:55.035Z"
+  },
+  {
+    "id": "6028023525",
+    "title": "IT Service Desk Analyst",
+    "company": "IT Service Desk Analyst",
+    "matched": false,
+    "date": "2027-01-01T19:21:01.464Z"
+  },
+  {
+    "id": "6028024358",
+    "title": "Data Analyst",
+    "company": "Pulse Group",
+    "matched": false,
+    "date": "2027-01-01T19:21:07.736Z"
+  },
+  {
+    "id": "6028026699",
+    "title": "Validation Analyst",
+    "company": "Biomap Ltd",
+    "matched": false,
+    "date": "2027-01-01T19:21:13.989Z"
+  },
+  {
+    "id": "6028023759",
+    "title": "Validation Analyst",
+    "company": "Biomap Ltd",
+    "matched": false,
+    "date": "2027-01-01T19:21:20.254Z"
+  },
+  {
+    "id": "6028025842",
+    "title": "Analyst or Associate",
+    "company": "GAK Capital",
+    "matched": true,
+    "date": "2027-01-01T19:21:27.118Z"
   }
 ]
