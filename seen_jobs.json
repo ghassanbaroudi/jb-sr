@@ -5962,5 +5962,19 @@
     "company": "GAK Capital",
     "matched": true,
     "date": "2027-01-01T19:21:27.118Z"
+  },
+  {
+    "id": "6028610921",
+    "title": "Delegated Authority Analyst",
+    "company": "Travelers",
+    "matched": true,
+    "date": "2027-01-02T00:58:17.193Z"
+  },
+  {
+    "id": "6028610908",
+    "title": "Senior Actuarial Analyst, Financial Lines",
+    "company": "Travelers",
+    "matched": false,
+    "date": "2027-01-02T00:58:23.635Z"
   }
 ]
